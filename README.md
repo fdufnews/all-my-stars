@@ -485,6 +485,7 @@
 
 ## Rust 
 
+- [JorgeGBeltre/EspressoOS](https://github.com/JorgeGBeltre/EspressoOS) - EspressoOS: A from‑scratch operating system for ESP32-S3, written entirely in Rust. A Linux‑inspired kernel (VFS, scheduler, syscalls, everything is a file) with no dependencies on Espressif IDF or Ar
 - [dotcypress/ula](https://github.com/dotcypress/ula) - μLA: Micro Logic Analyzer for RP2040
 - [Builditluc/wiki-tui](https://github.com/Builditluc/wiki-tui) - A simple and easy to use Wikipedia Text User Interface
 - [rgwood/systemctl-tui](https://github.com/rgwood/systemctl-tui) - A fast, simple TUI for interacting with systemd services and their logs
@@ -495,6 +496,7 @@
 
 ## Shell 
 
+- [techjarves/Linux-on-Samsung](https://github.com/techjarves/Linux-on-Samsung) - 🚀 Convert your Samsung Galaxy into a fully functional, GPU-accelerated Linux Desktop using Termux! Supports XFCE, KDE Plasma, and Snapdragon GPU drivers.
 - [diddy-boy/mini-pi-media-server](https://github.com/diddy-boy/mini-pi-media-server) - Mini Pi media server for a Raspberry pi.
 - [tve/esp32-backtrace](https://github.com/tve/esp32-backtrace) - Simple bash script to annotate an ESP32 exception backtrace with source code info
 - [xwmx/bash-boilerplate](https://github.com/xwmx/bash-boilerplate) - A collection of Bash scripts for creating safe and useful command line programs.
