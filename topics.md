@@ -507,6 +507,8 @@
 
 ## others 
 
+- [techjarves/Linux-on-Samsung](https://github.com/techjarves/Linux-on-Samsung) - 🚀 Convert your Samsung Galaxy into a fully functional, GPU-accelerated Linux Desktop using Termux! Supports XFCE, KDE Plasma, and Snapdragon GPU drivers.
+- [JorgeGBeltre/EspressoOS](https://github.com/JorgeGBeltre/EspressoOS) - EspressoOS: A from‑scratch operating system for ESP32-S3, written entirely in Rust. A Linux‑inspired kernel (VFS, scheduler, syscalls, everything is a file) with no dependencies on Espressif IDF or Ar
 - [Koakno/KoaOS-for-the-Heltec-V4](https://github.com/Koakno/KoaOS-for-the-Heltec-V4) - An operating system for the Heltec V4
 - [Kin1009/M5OS](https://github.com/Kin1009/M5OS) - A firmware for the M5StickS3 with app support (in .py) with builtin system APIs and UI kits.
 - [viniciushnf/M5StickS3-GPS-GNSS-Monitor](https://github.com/viniciushnf/M5StickS3-GPS-GNSS-Monitor) - GPS & GNSS Monitor firmware for M5StickS3 with real-time data, route statistics, configurable units, timezone, display settings, and persistent configuration storage.
