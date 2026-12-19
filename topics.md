@@ -59,6 +59,7 @@
 - [monitoring](#monitoring)
 - [music](#music)
 - [neovim](#neovim)
+- [numpy](#numpy)
 - [open-source](#open-source)
 - [operating-system](#operating-system)
 - [others](#others)
@@ -493,6 +494,10 @@
 
 - [LazyVim/LazyVim](https://github.com/LazyVim/LazyVim) - Neovim config for the lazy
 - [neovim/neovim](https://github.com/neovim/neovim) - Vim-fork focused on extensibility and usability
+
+## numpy 
+
+- [v923z/micropython-ulab](https://github.com/v923z/micropython-ulab) - a numpy-like fast vector module for micropython, circuitpython, and their derivatives
 
 ## open-source 
 
