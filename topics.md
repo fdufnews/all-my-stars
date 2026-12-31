@@ -512,6 +512,9 @@
 
 ## others 
 
+- [ralphxavier/SI4735](https://github.com/ralphxavier/SI4735) - SI4735 / SI4732 Radio
+- [esp32-si4732/awesome-ats-mini](https://github.com/esp32-si4732/awesome-ats-mini) - A list of projects related to ATS Mini
+- [13HN2709/ats-mini](https://github.com/13HN2709/ats-mini) - ATS Mini firmware fork
 - [techjarves/Linux-on-Samsung](https://github.com/techjarves/Linux-on-Samsung) - 🚀 Convert your Samsung Galaxy into a fully functional, GPU-accelerated Linux Desktop using Termux! Supports XFCE, KDE Plasma, and Snapdragon GPU drivers.
 - [JorgeGBeltre/EspressoOS](https://github.com/JorgeGBeltre/EspressoOS) - EspressoOS: A from‑scratch operating system for ESP32-S3, written entirely in Rust. A Linux‑inspired kernel (VFS, scheduler, syscalls, everything is a file) with no dependencies on Espressif IDF or Ar
 - [Koakno/KoaOS-for-the-Heltec-V4](https://github.com/Koakno/KoaOS-for-the-Heltec-V4) - An operating system for the Heltec V4
