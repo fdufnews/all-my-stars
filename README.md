@@ -47,6 +47,7 @@
 
 ## C 
 
+- [ralphxavier/SI4735](https://github.com/ralphxavier/SI4735) - SI4735 / SI4732 Radio
 - [v923z/micropython-ulab](https://github.com/v923z/micropython-ulab) - a numpy-like fast vector module for micropython, circuitpython, and their derivatives
 - [Koakno/KoaOS-for-the-Heltec-V4](https://github.com/Koakno/KoaOS-for-the-Heltec-V4) - An operating system for the Heltec V4
 - [unkyulee/micro-journal-mcu](https://github.com/unkyulee/micro-journal-mcu) - Micro Journal Firmware for MCU. ESP32, RP2040
@@ -139,6 +140,7 @@
 
 ## C++ 
 
+- [13HN2709/ats-mini](https://github.com/13HN2709/ats-mini) - ATS Mini firmware fork
 - [numbpill3d/cardputer-adv-diviner](https://github.com/numbpill3d/cardputer-adv-diviner) - Generative creative underground aesthetic companion firmware for the M5Stack Cardputer ADV: a pocket synth, visual instrument, Gemini browser, and authorized Wi-Fi/BLE/LAN toolkit with 16 rites.
 - [viniciushnf/M5StickS3-GPS-GNSS-Monitor](https://github.com/viniciushnf/M5StickS3-GPS-GNSS-Monitor) - GPS & GNSS Monitor firmware for M5StickS3 with real-time data, route statistics, configurable units, timezone, display settings, and persistent configuration storage.
 - [OpenStickCommunity/GP2040-CE](https://github.com/OpenStickCommunity/GP2040-CE) - Multi-Platform Gamepad Firmware for Raspberry Pi Pico and other RP2040 boards
@@ -346,6 +348,7 @@
 
 ## Others 
 
+- [esp32-si4732/awesome-ats-mini](https://github.com/esp32-si4732/awesome-ats-mini) - A list of projects related to ATS Mini
 - [Prokuon/term512](https://github.com/Prokuon/term512) - CardputerAdv expansion kit for AREA512 firmware
 - [macobt-a11y/CYD-LED-matrix-control-interface-8x8-rgb](https://github.com/macobt-a11y/CYD-LED-matrix-control-interface-8x8-rgb) - 
 - [Lucaslhm/Flipper-IRDB](https://github.com/Lucaslhm/Flipper-IRDB) - A collective of different IRs for the Flipper
