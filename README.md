@@ -73,7 +73,7 @@
 - [robjen/GFX_fonts](https://github.com/robjen/GFX_fonts) - A collection of fonts compatible with Adafruit GFX library mostly small many fixed format
 - [sqfmi/Watchy](https://github.com/sqfmi/Watchy) - Watchy - An Open Source E-Ink Smartwatch
 - [panjanek/esp-rgb-matrix](https://github.com/panjanek/esp-rgb-matrix) - Led matrix with REST API and UDP streaming based on ESP8266
-- [cnadler86/micropython-camera-API](https://github.com/cnadler86/micropython-camera-API) - Camera API for micropython as user module, with precompiled FW, starting with the esp32 port.
+- [cnadler86/micropython-camera-API](https://github.com/cnadler86/micropython-camera-API) - Camera binding for micropython as user module, with precompiled FW, starting with the esp32 port.
 - [VolosR/watchESP](https://github.com/VolosR/watchESP) - 
 - [ElderlyPirate/Bus_Pirate](https://github.com/ElderlyPirate/Bus_Pirate) - Community developed firmware for Bus Pirate version 3 and 4
 - [Spooks4576/Ghost_ESP](https://github.com/Spooks4576/Ghost_ESP) - Ghost ESP is a ESP32 Firmware that Revolutionizes the way we use ESP32 devices in a Pen Testing aspect
